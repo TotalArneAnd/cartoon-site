@@ -682,5 +682,17 @@
     "source_name": "3News",
     "source_url": "https://3news.com/news/odd-but-true/odd-but-true-friday-27-november-2026",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-11-29-1500-three-eared-kitten-checkup",
+    "date": "2026-11-29T15:00:43.781074+01:00",
+    "title": "Three-eared kitten checkup",
+    "caption": "The vet's notes read: 'Hearing appears excellent. Likely hears thoughts.'",
+    "blurb": "A Florida man rescued a kitten rejected by its mother and discovered it had a third ear. Local veterinarians said they had never seen such a condition before.",
+    "alt_text": "A veterinarian examines a small three-eared kitten on an examination table, staring at the extra ear while holding a stethoscope.",
+    "image": "img/2026-11-29-1500-three-eared-kitten-checkup.png",
+    "source_name": "New York Post",
+    "source_url": "https://nypost.com/2026/11/28/lifestyle/florida-man-rescues-abandoned-kitten-discovers-he-has-three-ears/",
+    "panel_count": 1
   }
 ]
