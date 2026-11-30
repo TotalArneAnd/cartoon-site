@@ -706,5 +706,17 @@
     "source_name": "Indian Express",
     "source_url": "https://indianexpress.com/article/trending/trending-globally/tipsy-man-neatly-folds-laundry-in-bangkok-back-alley-sparks-hilarious-reactions-online-10982402/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-11-30-1200-the-egg-man",
+    "date": "2026-11-30T12:00:43.740863+01:00",
+    "title": "The Egg Man",
+    "caption": "He'd found that the element of surprise worked best when the opponent never saw it coming.",
+    "blurb": "An unidentified man in Denver was caught on video repeatedly stopping Waymo self-driving cars by placing traffic cones in front of them and then pelting them with eggs. The attacks occurred 30 times, causing $2,000 in damage per incident. The district attorney's office declined to press charges, calling it a civil matter.",
+    "alt_text": "A man with a ponytail places a traffic cone in front of a Waymo robotaxi at night, with a carton of eggs under his arm.",
+    "image": "img/2026-11-30-1200-the-egg-man.png",
+    "source_name": "Boing Boing",
+    "source_url": "https://boingboing.net/2026/11/28/man-who-surrounds-waymo-robotaxis-with-traffic-cones-then-eggs-them-has-done-it-30-times.html",
+    "panel_count": 1
   }
 ]
