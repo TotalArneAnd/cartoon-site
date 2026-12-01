@@ -742,5 +742,17 @@
     "source_name": "UPI",
     "source_url": "https://www.upi.com/Odd_News/2026/11/30/maine-metal-detector-lost-ring-blasting-cap/1611796059119/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-01-2000-the-obstructionist",
+    "date": "2026-12-01T20:00:43.724164+01:00",
+    "title": "The Obstructionist",
+    "caption": "He found that the element of surprise worked best when the opponent never saw it coming.",
+    "blurb": "A man in Denver has been trapping Waymo self-driving taxis by placing traffic cones around them and pelting them with eggs at least 30 times. The Denver District Attorney's Office declined to file charges, calling it a civil matter.",
+    "alt_text": "A white self-driving car sits surrounded by orange traffic cones, with egg yolk on the windshield, while a man holding a carton of eggs watches calmly.",
+    "image": "img/2026-12-01-2000-the-obstructionist.png",
+    "source_name": "Electrek",
+    "source_url": "https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis",
+    "panel_count": 1
   }
 ]
