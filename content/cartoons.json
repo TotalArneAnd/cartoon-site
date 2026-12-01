@@ -754,5 +754,17 @@
     "source_name": "Electrek",
     "source_url": "https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-01-2300-the-tall-newborn",
+    "date": "2026-12-01T23:00:43.739861+01:00",
+    "title": "The Tall Newborn",
+    "caption": "The pediatrician assured her that some babies were just tall for their age.",
+    "blurb": "The Oklahoma City Zoo announced the birth of Neema, a female giraffe calf born November 25 who measured 5 feet 9 inches tall and weighed 112 pounds. The calf is healthy and thriving under the care of zoo staff.",
+    "alt_text": "A newborn giraffe calf stands beside a zookeeper in a barn, with a height chart on the wall marking its height at 5 feet 9 inches.",
+    "image": "img/2026-12-01-2300-the-tall-newborn.png",
+    "source_name": "Journal Record",
+    "source_url": "https://journalrecord.com/2026/11/30/oklahoma-city-zoo-welcomes-giraffe-calf-neema/",
+    "panel_count": 1
   }
 ]
