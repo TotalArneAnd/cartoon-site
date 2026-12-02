@@ -778,5 +778,17 @@
     "source_name": "UPI",
     "source_url": "https://www.upi.com/Odd_News/2026/12/01/cal-fire-san-mateo-Pescadero-sea-lion/3201796141457/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-02-1500-design-review",
+    "date": "2026-12-02T15:00:43.768079+01:00",
+    "title": "Design review",
+    "caption": "The mayor had asked for something festive on a budget, and the finance department had been very, very literal.",
+    "blurb": "São Paulo's Christmas decorations along Paulista Avenue, costing nearly 7 million reais, were widely mocked for looking like children's cardboard drawings. The mayor ordered their removal, and prosecutors began investigating suspected overpricing.",
+    "alt_text": "Two men in suits stand on a city sidewalk looking up at crude crayon Christmas drawings taped between lampposts.",
+    "image": "img/2026-12-02-1500-design-review.png",
+    "source_name": "London Daily",
+    "source_url": "https://londondaily.com/sao-paulo-s-ghastly-eyesore-christmas-display-faces-spending-inquiry",
+    "panel_count": 1
   }
 ]
