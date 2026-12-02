@@ -766,5 +766,17 @@
     "source_name": "Journal Record",
     "source_url": "https://journalrecord.com/2026/11/30/oklahoma-city-zoo-welcomes-giraffe-calf-neema/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-02-1200-wrong-turn",
+    "date": "2026-12-02T12:00:43.721763+01:00",
+    "title": "Wrong turn",
+    "caption": "The station captain's only question was where he'd picked up the uniform.",
+    "blurb": "A sea lion wandered more than a mile inland and into the parking lot of a fire station in Pescadero, California. Fire officials said the animal had 'taken a wrong turn.' It was collected by the Marine Mammal Center for evaluation without incident.",
+    "alt_text": "A sea lion in firefighter gear sits behind a reception desk, holding a clipboard, while a firefighter stands in front with crossed arms. A map on the wall shows the route inland.",
+    "image": "img/2026-12-02-1200-wrong-turn.png",
+    "source_name": "UPI",
+    "source_url": "https://www.upi.com/Odd_News/2026/12/01/cal-fire-san-mateo-Pescadero-sea-lion/3201796141457/",
+    "panel_count": 1
   }
 ]
