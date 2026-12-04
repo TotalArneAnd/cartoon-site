@@ -826,5 +826,17 @@
     "source_name": "VICE",
     "source_url": "https://www.vice.com/en/article/watch-doordash-driver-accidentally-crashes-funeral-mid-eulogy-looking-for-his-customer/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-04-2300-holiday-perch",
+    "date": "2026-12-04T23:00:43.779854+01:00",
+    "title": "Holiday Perch",
+    "caption": "The display had certainly drawn more attention than the nativity scene.",
+    "blurb": "A viral video showed a hen perched on a strand of Christmas lights, rocking back and forth as if the lights were a playground. The post delighted viewers looking for lighthearted holiday content.",
+    "alt_text": "A hen stands on a strand of glowing Christmas lights draped over a porch railing, while a woman watches from the doorway with a tired expression.",
+    "image": "img/2026-12-04-2300-holiday-perch.png",
+    "source_name": "Yahoo News",
+    "source_url": "https://www.yahoo.com/lifestyle/pets-animals/articles/chicken-perches-christmas-lights-accidentally-013700256.html",
+    "panel_count": 1
   }
 ]
