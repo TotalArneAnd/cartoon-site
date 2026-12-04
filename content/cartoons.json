@@ -790,5 +790,17 @@
     "source_name": "London Daily",
     "source_url": "https://londondaily.com/sao-paulo-s-ghastly-eyesore-christmas-display-faces-spending-inquiry",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-04-1200-return-address",
+    "date": "2026-12-04T12:00:43.771270+01:00",
+    "title": "Return Address",
+    "caption": "The label had clearly been printed before the merchandise had finished using the box.",
+    "blurb": "A South Dakota woman's cat named Blueberry hid inside an Amazon return box and was shipped nearly 600 miles to Nebraska. UPS workers in Omaha discovered the cat and called the owner, and a veterinarian driving back for Thanksgiving returned the cat safely.",
+    "alt_text": "A woman in a warehouse uniform sits at a table staring at a cat peeking out of a cardboard box, with a return label taped to the cat's ear.",
+    "image": "img/2026-12-04-1200-return-address.png",
+    "source_name": "UPI",
+    "source_url": "https://www.upi.com/Odd_News/2026/12/02/cat-stows-away-Amazon-package-600-miles/9251796233971/",
+    "panel_count": 1
   }
 ]
