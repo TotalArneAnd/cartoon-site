@@ -802,5 +802,17 @@
     "source_name": "UPI",
     "source_url": "https://www.upi.com/Odd_News/2026/12/02/cat-stows-away-Amazon-package-600-miles/9251796233971/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-04-1500-inventory-adjustments",
+    "date": "2026-12-04T15:00:43.694895+01:00",
+    "title": "Inventory Adjustments",
+    "caption": "After a brief review of the footage, the department had decided to bring in an outside consultant.",
+    "blurb": "A raccoon found inside a Virginia ABC liquor store became an internet sensation after animal control posted photos. Merchandise sales from the viral fame generated over $300,000 for the county animal protection department, funding body cameras, animal enrichment areas, and livestock equipment.",
+    "alt_text": "A raccoon in a tiny suit sits at a desk across from a human animal control officer who is pointing at papers while the raccoon holds a small pair of handcuffs.",
+    "image": "img/2026-12-04-1500-inventory-adjustments.png",
+    "source_name": "WSET",
+    "source_url": "https://wset.com/news/local/viral-drunk-raccoon-who-got-into-virginia-abc-liquor-store-helps-raise-300k-for-animals",
+    "panel_count": 1
   }
 ]
