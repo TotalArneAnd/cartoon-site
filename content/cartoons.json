@@ -814,5 +814,17 @@
     "source_name": "WSET",
     "source_url": "https://wset.com/news/local/viral-drunk-raccoon-who-got-into-virginia-abc-liquor-store-helps-raise-300k-for-animals",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-04-2000-wrong-address",
+    "date": "2026-12-04T20:00:43.711065+01:00",
+    "title": "Wrong Address",
+    "caption": "He had always believed showing up was half the battle.",
+    "blurb": "A DoorDash driver carrying fast food walked into an Alabama man's memorial service while searching for someone named Sarah. The driver passed the casket and raised his drink in a toast before realizing his mistake; the widow later said the family needed the laugh.",
+    "alt_text": "A man in a bright orange delivery coat stands by a casket raising a drink in a toast while mourners in a chapel stare at him in shock.",
+    "image": "img/2026-12-04-2000-wrong-address.png",
+    "source_name": "VICE",
+    "source_url": "https://www.vice.com/en/article/watch-doordash-driver-accidentally-crashes-funeral-mid-eulogy-looking-for-his-customer/",
+    "panel_count": 1
   }
 ]
