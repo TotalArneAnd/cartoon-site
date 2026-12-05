@@ -838,5 +838,17 @@
     "source_name": "Yahoo News",
     "source_url": "https://www.yahoo.com/lifestyle/pets-animals/articles/chicken-perches-christmas-lights-accidentally-013700256.html",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-05-1200-flamingo-eviction",
+    "date": "2026-12-05T12:00:43.711953+01:00",
+    "title": "Flamingo eviction",
+    "caption": "He had not factored in the guest's opinion of his interior decorating, nor of him.",
+    "blurb": "A Canadian man visiting Las Vegas drank roughly 30 to 40 beers over 24 hours, then stole a 27-year-old Chilean flamingo named Peachy from a hotel wildlife habitat. He carried the bird through an elevator to his hotel room and was later sentenced to probation and community service.",
+    "alt_text": "A man in a rumpled suit stands in a hotel room holding a beer can, staring at a pink flamingo perched on the bed, which looks at him with a judgmental expression.",
+    "image": "img/2026-12-05-1200-flamingo-eviction.png",
+    "source_name": "VICE",
+    "source_url": "https://www.vice.com/en/article/canadian-man-banned-from-las-vegas-strip-after-drinking-40-beers-stealing-live-flamingo-from-hotel/",
+    "panel_count": 1
   }
 ]
