@@ -922,5 +922,17 @@
     "source_name": "UPI",
     "source_url": "https://www.upi.com/Odd_News/2026/12/07/stolen-dinosaur-statue-sinclair-blaine-washington/9161796664579/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-08-1500-candy-cane-record",
+    "date": "2026-12-08T15:00:43.665455+01:00",
+    "title": "Candy Cane Record",
+    "caption": "She was not about to let one empty branch cost her town the title.",
+    "blurb": "Volunteers in Sélestat, France, covered a Christmas tree with 8,300 candy canes in a charity relay, aiming to beat the Guinness World Record of 6,425 set by Grove City, Ohio. Sélestat calls itself the Christmas tree capital since 1521, and certification of the new record was still pending.",
+    "alt_text": "A woman in a red coat stands beside a Christmas tree completely covered in candy canes. She holds one last candy cane and studies a small bare spot on a branch.",
+    "image": "img/2026-12-08-1500-candy-cane-record.png",
+    "source_name": "The Odd Brief",
+    "source_url": "https://theoddbrief.com/posts/selestat-candy-canes-christmas-tree-record/",
+    "panel_count": 1
   }
 ]
