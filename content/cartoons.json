@@ -970,5 +970,17 @@
     "source_name": "UPI Odd News",
     "source_url": "https://www.upi.com/Odd_News/2026/12/08/most-bashed-bridge-mince-pies/2971796744168/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-09-2000-a-new-visual-condition",
+    "date": "2026-12-09T20:00:43.721220+01:00",
+    "title": "A new visual condition",
+    "caption": "The brain had not yet completed its update on human faces.",
+    "blurb": "A 28-year-old man developed a rare neurological condition after brain surgery that made him see his cat's facial features superimposed on human faces. Researchers at Dartmouth used AI to recreate his visual experience, showing how the brain blends memory with perception after trauma.",
+    "alt_text": "A man at a kitchen table stares at another man with cat's eyes, while holding a coffee cup.",
+    "image": "img/2026-12-09-2000-a-new-visual-condition.png",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+    "panel_count": 1
   }
 ]
