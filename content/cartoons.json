@@ -946,5 +946,17 @@
     "source_name": "Falmouth Packet",
     "source_url": "https://www.falmouthpacket.co.uk/news/26792722.cornwall-council-sends-former-falmouth-chef-bizarre-39-digit-bill/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-09-1200-the-confectionery-assault",
+    "date": "2026-12-09T12:00:43.713844+01:00",
+    "title": "The confectionery assault",
+    "caption": "He had come to turn himself in for the snowman.",
+    "blurb": "A man in Burlington, Wisconsin, was caught on video biting a large inflatable snowman until it deflated. The police posted the footage online, and the suspect later turned himself in, described as remorseful.",
+    "alt_text": "A man in a winter coat holds a deflated plastic snowman by the neck while a police sergeant looks at him from behind a desk.",
+    "image": "img/2026-12-09-1200-the-confectionery-assault.png",
+    "source_name": "Milwaukee Journal Sentinel",
+    "source_url": "https://www.jsonline.com/story/news/local/wisconsin/2026/12/08/burlington-police-video-man-biting-inflatable-snowman/93144742007/",
+    "panel_count": 1
   }
 ]
