@@ -958,5 +958,17 @@
     "source_name": "Milwaukee Journal Sentinel",
     "source_url": "https://www.jsonline.com/story/news/local/wisconsin/2026/12/08/burlington-police-video-man-biting-inflatable-snowman/93144742007/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-09-1500-festive-cargo-spill",
+    "date": "2026-12-09T15:00:43.732977+01:00",
+    "title": "Festive cargo spill",
+    "caption": "The bridge had never had a complaint about the delivery.",
+    "blurb": "A truck carrying mince pies crashed into the A5 Watling Street railroad bridge near Hinckley, Leicestershire, spilling its cargo across the road. The bridge is Britain's most frequently struck overpass, with 26 hits in the past year.",
+    "alt_text": "A low railroad bridge with a spilled truck and scattered pies on the road, with one pie balanced on the bridge's warning sign.",
+    "image": "img/2026-12-09-1500-festive-cargo-spill.png",
+    "source_name": "UPI Odd News",
+    "source_url": "https://www.upi.com/Odd_News/2026/12/08/most-bashed-bridge-mince-pies/2971796744168/",
+    "panel_count": 1
   }
 ]
