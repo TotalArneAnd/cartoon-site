@@ -982,5 +982,17 @@
     "source_name": "ScienceDaily",
     "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-11-1200-owl-s-defense",
+    "date": "2026-12-11T12:00:43.749907+01:00",
+    "title": "Owl's defense",
+    "caption": "The owl maintained that each attack was a misunderstanding and that the witnesses had simply not apologized properly.",
+    "blurb": "A barred owl believed to have attacked over a dozen people in Brookline, Massachusetts, was captured by animal control after weeks of swooping attacks. The owl struck silently from behind, leaving scratches on residents in the Griggs Park area.",
+    "alt_text": "A barred owl sits on a stool in a police interview room across a desk from a weary officer holding a notepad.",
+    "image": "img/2026-12-11-1200-owl-s-defense.png",
+    "source_name": "UPI Odd News",
+    "source_url": "https://www.upi.com/Odd_News/2026/12/10/brookline-owl-attacks-captured/2481796925774/",
+    "panel_count": 1
   }
 ]
