@@ -1006,5 +1006,17 @@
     "source_name": "UPI Odd News",
     "source_url": "https://www.upi.com/Odd_News/2026/12/10/lotto-michigan-lottery-online-game-accidental-click/8491796925271/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-11-2000-the-new-tenant",
+    "date": "2026-12-11T20:00:43.789646+01:00",
+    "title": "The new tenant",
+    "caption": "She decided to wait for the landlord to handle the noise complaint.",
+    "blurb": "A mountain lion was found lying calmly in the stairwell of a North Boulder apartment complex, one day after Colorado Parks and Wildlife warned of increased mountain lion activity. Authorities safely guided the big cat out of the building.",
+    "alt_text": "A mountain lion lies curled in an apartment stairwell while a woman in a bathrobe stands at the top holding a laundry basket and staring down.",
+    "image": "img/2026-12-11-2000-the-new-tenant.png",
+    "source_name": "Denver7",
+    "source_url": "https://www.denver7.com/news/local-news/mountain-lion-spotted-in-boulder-apartment-stairwell-days-after-cpw-warns-of-increased-activity",
+    "panel_count": 1
   }
 ]
