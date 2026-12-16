@@ -1042,5 +1042,17 @@
     "source_name": "Salisbury Journal",
     "source_url": "https://www.salisburyjournal.co.uk/",
     "panel_count": 2
+  },
+  {
+    "slug": "2026-12-16-2000-in-store-marathon",
+    "date": "2026-12-16T20:00:37.219216+01:00",
+    "title": "In-Store Marathon",
+    "caption": "He had not paid the entry fee just to be passed on the inside by someone who hadn't even changed out of his work clothes.",
+    "blurb": "The world's first marathon held entirely inside an IKEA store took place in Croydon, London. 120 runners completed 34 laps through showrooms, the market hall, and up the travelator. Finishers received Swedish meatballs and flat-pack medals requiring assembly; overtaking was banned in the kitchenware section to protect fragile items.",
+    "alt_text": "A man in running clothes jogs through a bedroom showroom, passing a fully dressed man reading a book on a bed.",
+    "image": "img/2026-12-16-2000-in-store-marathon.png",
+    "source_name": "UPI",
+    "source_url": "https://www.upi.com/Odd_News/2026/12/15/ikea-marathon-london/2751797342235/",
+    "panel_count": 1
   }
 ]
