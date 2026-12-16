@@ -1030,5 +1030,17 @@
     "source_name": "The Charlotte Observer",
     "source_url": "https://www.charlotteobserver.com/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-16-1500-skyline-approval",
+    "date": "2026-12-16T15:00:37.122983+01:00",
+    "title": "Skyline Approval",
+    "caption": "The sheep had never understood why the gods were so fond of that shape.",
+    "blurb": "A pilot flew an 85-minute route over Wiltshire, England, tracing an 11-mile-tall Father Christmas figure on FlightRadar24. He said the tight turns needed to draw the eyes were the hardest part.",
+    "alt_text": "A pilot in a small airplane cockpit holds a flight map showing a winding Christmas figure shape, while on the ground a farmer, a sheep and a cow look up at the sky.",
+    "image": "img/2026-12-16-1500-skyline-approval.png",
+    "source_name": "Salisbury Journal",
+    "source_url": "https://www.salisburyjournal.co.uk/",
+    "panel_count": 2
   }
 ]
