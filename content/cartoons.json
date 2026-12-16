@@ -1054,5 +1054,17 @@
     "source_name": "UPI",
     "source_url": "https://www.upi.com/Odd_News/2026/12/15/ikea-marathon-london/2751797342235/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-16-2300-the-weasel-s-demand",
+    "date": "2026-12-16T23:00:37.184911+01:00",
+    "title": "The Weasel's Demand",
+    "caption": "It was the second slipper that broke the negotiation.",
+    "blurb": "A security camera in Michigan recorded a long-tailed weasel chasing a man in circles, attempting to steal his slippers and frightening his pet chickens. The man seemed genuinely terrified of the small but relentless animal, though no one was harmed.",
+    "alt_text": "A weasel holding a slipper stands on a lawn, facing a man in pajamas who has his hands up.",
+    "image": "img/2026-12-16-2300-the-weasel-s-demand.png",
+    "source_name": "Boing Boing",
+    "source_url": "https://boingboing.net/2026/12/15/weasel-chases-man.html",
+    "panel_count": 1
   }
 ]
