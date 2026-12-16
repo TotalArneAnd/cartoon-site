@@ -1018,5 +1018,17 @@
     "source_name": "Denver7",
     "source_url": "https://www.denver7.com/news/local-news/mountain-lion-spotted-in-boulder-apartment-stairwell-days-after-cpw-warns-of-increased-activity",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-16-1200-fish-on-transformer",
+    "date": "2026-12-16T12:00:37.126928+01:00",
+    "title": "Fish on Transformer",
+    "caption": "It had been a perfect fillet before the takeout went wrong.",
+    "blurb": "An osprey flying over Cedar Point, North Carolina, dropped a large gar fish onto a utility pole transformer, causing a power outage. Linemen found the fish tangled in the equipment and logged the incident as 'fish on transformer.'",
+    "alt_text": "An osprey sits on a utility pole, looking down at a fish draped across the power lines, holding a fork in one talon with a lunchbox on its back.",
+    "image": "img/2026-12-16-1200-fish-on-transformer.png",
+    "source_name": "The Charlotte Observer",
+    "source_url": "https://www.charlotteobserver.com/",
+    "panel_count": 1
   }
 ]
