@@ -1078,5 +1078,17 @@
     "source_name": "MassLive",
     "source_url": "https://www.masslive.com/news/2026/12/rochester-police-capture-runaway-bull-from-middleborough-in-high-steaks-operation.html",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-17-1500-fox-takes-the-ferry",
+    "date": "2026-12-17T15:00:37.287461+01:00",
+    "title": "Fox Takes the Ferry",
+    "caption": "He had known the fare was one-way.",
+    "blurb": "A critically injured Catalina Island fox with a severe leg infection was transported by ferry from the island to the Santa Barbara Zoo for treatment. Because Catalina Island foxes are a protected subspecies and conservation rules prohibit moving animals back, he now lives permanently on the mainland.",
+    "alt_text": "A small fox stands on the deck of a ferry, holding a tiny suitcase in its mouth, looking back at a distant island, with a ferry worker standing beside it.",
+    "image": "img/2026-12-17-1500-fox-takes-the-ferry.png",
+    "source_name": "Catalina Island Conservancy",
+    "source_url": "https://catalinaconservancy.org/stories/vehicle-deaths-surge-as-catalina-island-fox-population-increases/",
+    "panel_count": 1
   }
 ]
