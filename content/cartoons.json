@@ -1066,5 +1066,17 @@
     "source_name": "Boing Boing",
     "source_url": "https://boingboing.net/2026/12/15/weasel-chases-man.html",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-17-1200-bull-lasso-attempt",
+    "date": "2026-12-17T12:00:37.289400+01:00",
+    "title": "Bull Lasso Attempt",
+    "caption": "It was at this point that the bull began to doubt his qualifications.",
+    "blurb": "Officers in Rochester, Massachusetts responded to a loose bull that escaped from Middleborough and attempted to lasso it, later joking that watching five seasons of Yellowstone does not make you a cowboy. The bull was safely corralled with help from animal control officers and no one was injured.",
+    "alt_text": "A bull stands in a grassy field with a lasso looped around its neck, while a police officer holds the other end of the rope and looks at the bull with a resigned expression.",
+    "image": "img/2026-12-17-1200-bull-lasso-attempt.png",
+    "source_name": "MassLive",
+    "source_url": "https://www.masslive.com/news/2026/12/rochester-police-capture-runaway-bull-from-middleborough-in-high-steaks-operation.html",
+    "panel_count": 1
   }
 ]
