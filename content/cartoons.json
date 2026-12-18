@@ -1114,5 +1114,17 @@
     "source_name": "UPI Odd News",
     "source_url": "https://www.upi.com/Odd_News/2026/12/17/loose-bull-rochester-massachusetts/1081797519480/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-18-2000-reindeer-and-the-paperwork",
+    "date": "2026-12-18T20:00:37.402408+01:00",
+    "title": "Reindeer and the paperwork",
+    "caption": "The flight plan had been approved, but the cargo manifest was missing a stamp.",
+    "blurb": "Danish police discovered seven reindeer in small pallet cages during a check at a motorway rest area in southern Denmark. The driver lacked the required paperwork to transport the animals to Germany. Police appealed for the owner and joked that they hoped it wasn't Santa Claus.",
+    "alt_text": "Seven reindeer stand in a police impound lot. The lead reindeer holds papers in its mouth and extends them toward a female police officer with a clipboard.",
+    "image": "img/2026-12-18-2000-reindeer-and-the-paperwork.png",
+    "source_name": "The Guardian",
+    "source_url": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
+    "panel_count": 1
   }
 ]
