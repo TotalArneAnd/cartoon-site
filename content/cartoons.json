@@ -1126,5 +1126,17 @@
     "source_name": "The Guardian",
     "source_url": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-19-1200-holiday-string-lights",
+    "date": "2026-12-19T12:00:37.372022+01:00",
+    "title": "Holiday string lights",
+    "caption": "The initial design had passed inspection, but the first practical test was another matter.",
+    "blurb": "The small Alicante village of Agost installed Christmas lights that residents joked looked like male anatomy. The decorations became the subject of jokes on national television before the town hall took them down and replaced them.",
+    "alt_text": "Two men in safety vests stand on ladders under a cloudy sky. One holds a long string of Christmas lights; the other studies a blueprint with a worried expression.",
+    "image": "img/2026-12-19-1200-holiday-string-lights.png",
+    "source_name": "The Odd Brief",
+    "source_url": "https://theoddbrief.com/posts/agost-alicante-christmas-lights-unfortunate-shape-replaced/",
+    "panel_count": 1
   }
 ]
