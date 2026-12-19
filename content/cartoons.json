@@ -1150,5 +1150,17 @@
     "source_name": "3News",
     "source_url": "https://3news.com/news/odd-but-true/odd-but-true-friday-18-december-2026",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-19-2000-ship-in-a-bottle",
+    "date": "2026-12-19T20:00:37.513640+01:00",
+    "title": "Ship in a bottle",
+    "caption": "He had considered asking for a bigger bottle, but the challenge was the point.",
+    "blurb": "Vinod Sivaraj from Chennai assembled a three-masted galleon beside a lighthouse in a bottle just 2 cm long and 0.75 cm wide. He guided the horsehair rigging with a magnet held outside the glass, completing 19 pieces in five hours.",
+    "alt_text": "A man in a vest peers through a jeweler's loupe at a tiny glass bottle. A horsehair and a small magnet lie on the table beside him.",
+    "image": "img/2026-12-19-2000-ship-in-a-bottle.png",
+    "source_name": "Guinness World Records",
+    "source_url": "https://guinnessworldrecords.com/news/2026/12/Indian-artist-unveils-aspirin-sized-ship-in-a-bottle-taking-the-title-as-tiniest-ever.html",
+    "panel_count": 1
   }
 ]
