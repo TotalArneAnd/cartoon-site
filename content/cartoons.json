@@ -1186,5 +1186,17 @@
     "source_name": "BBC News",
     "source_url": "https://www.bbc.co.uk/news/articles/crq55d1ej549o",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-22-1500-the-return-of-the-rodent",
+    "date": "2026-12-22T15:00:37.358222+01:00",
+    "title": "The Return of the Rodent",
+    "caption": "Item three had been his own idea.",
+    "blurb": "A capybara named Nong Kapi escaped from its home in Pai, Thailand, on December 16. Rescue volunteers searched for four days using drones, but the animal simply walked back to its enclosure on its own late at night.",
+    "alt_text": "A capybara stands in its enclosure reading a to-do list taped to a fence, looking pleased with itself.",
+    "image": "img/2026-12-22-1500-the-return-of-the-rodent.png",
+    "source_name": "Khaosod English",
+    "source_url": "https://www.khaosodenglish.com/life/2026/12/20/missing-pai-capybara-walks-home-after-nearly-four-days/",
+    "panel_count": 1
   }
 ]
