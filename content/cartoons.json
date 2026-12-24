@@ -1210,5 +1210,17 @@
     "source_name": "ARTnews",
     "source_url": "https://www.artnews.com/art-news/news/saint-louis-art-museum-impressionism-show-closed-bird-1234811346/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-24-1200-the-return-of-gingy",
+    "date": "2026-12-24T12:00:37.523449+01:00",
+    "title": "The Return of Gingy",
+    "caption": "The return had gone better than expected, though the poem had been a last-minute addition.",
+    "blurb": "Two men stole a six-foot tall cardboard gingerbread man from a California brewery. After community pressure, they returned the cutout with $1,000 in cash and a rhyming apology poem, though the cutout had been broken in half during shipping.",
+    "alt_text": "Two men sit in a delivery truck at night, looking at a broken gingerbread cutout leaning against a brewery door with cash taped to it.",
+    "image": "img/2026-12-24-1200-the-return-of-gingy.png",
+    "source_name": "Parade",
+    "source_url": "https://parade.com/news/stolen-6-foot-gingerbread-man-returned-with-1000-and-an-apology-poem",
+    "panel_count": 1
   }
 ]
