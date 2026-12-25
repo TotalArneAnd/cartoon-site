@@ -1258,5 +1258,17 @@
     "source_name": "New York Post",
     "source_url": "https://nypost.com/2026/12/24/us-news/minneapolis-poo-poo-pee-pee-house-decks-the-halls-with-potty-humor-for-christmas/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-25-2000-custard-overload",
+    "date": "2026-12-25T20:00:37.392820+01:00",
+    "title": "Custard Overload",
+    "caption": "The cyber-attack had its priorities straight: custard first.",
+    "blurb": "A cyber-attack on an Australian supermarket caused bizarre Christmas Eve deliveries. One store received 60 litres of vanilla custard, 14 crates of broccoli, and enough coriander paste for four decades. Shoppers found $2 custard and $1/kg watermelons with hand-written special signs.",
+    "alt_text": "A supermarket aisle with a huge stack of vanilla custard cartons reaching the ceiling, crates of broccoli nearby, and a hand-written '$2' sign, with a bewildered shopper holding one carton.",
+    "image": "img/2026-12-25-2000-custard-overload.png",
+    "source_name": "The Guardian",
+    "source_url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+    "panel_count": 1
   }
 ]
