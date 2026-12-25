@@ -1270,5 +1270,17 @@
     "source_name": "The Guardian",
     "source_url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-25-2300-santa-investigation",
+    "date": "2026-12-25T23:00:37.447917+01:00",
+    "title": "Santa Investigation",
+    "caption": "The investigation concluded that the suspect had stopped for hot chocolate and was considered no longer a threat.",
+    "blurb": "Waterloo Regional Police in Ontario posted a video claiming an unidentified aircraft had entered local airspace. At a staged press conference, they revealed the pilot was an older man with a white beard wearing black boots and a red jacket who stopped at the airport for hot chocolate.",
+    "alt_text": "A police officer at a press conference podium holds up a photo of a man with a white beard in a red jacket and black boots, with a mug of hot chocolate on the podium.",
+    "image": "img/2026-12-25-2300-santa-investigation.png",
+    "source_name": "Hindustan Times",
+    "source_url": "https://www.hindustantimes.com/trending/canadian-police-serve-up-festive-mystery-with-investigation-into-santa-s-aircraft-101798176230408.html",
+    "panel_count": 1
   }
 ]
