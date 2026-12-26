@@ -1294,5 +1294,17 @@
     "source_name": "KUTV",
     "source_url": "https://kutv.com/news/local/deer-knocks-over-two-ogden-police-officers-after-freeing-itself-from-rope",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-26-1500-holiday-camouflage",
+    "date": "2026-12-26T15:00:37.500653+01:00",
+    "title": "Holiday Camouflage",
+    "caption": "The tour guide had assured them the white whale would be easy to spot.",
+    "blurb": "A rare white humpback whale was spotted off the coast of Hawaii Island on Christmas Eve by a Kona tour company. White humpbacks are extremely unusual, with the most famous being 'Migaloo' in Australia. The whale appeared healthy as it swam in Hawaiian waters.",
+    "alt_text": "A white humpback whale blends into the pale sandy seafloor just below the surface. A small boat with a 'Whale watching tour' sign drifts above. A seagull on the railing squints down at the water with a puzzled look.",
+    "image": "img/2026-12-26-1500-holiday-camouflage.png",
+    "source_name": "Hawaii News Now",
+    "source_url": "https://www.hawaiinewsnow.com/2026/12/25/white-humpback-whale-spotted-off-hawaii-island-christmas-eve/",
+    "panel_count": 1
   }
 ]
