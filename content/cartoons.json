@@ -1330,5 +1330,17 @@
     "source_name": "BBC News",
     "source_url": "https://www.bbc.co.uk/news/articles/c6kggn45e27xo",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-27-1500-cat-delivery",
+    "date": "2026-12-27T15:00:37.266270+01:00",
+    "title": "Cat Delivery",
+    "caption": "The delivery was slightly late, but the cargo was in good condition.",
+    "blurb": "A Chicago truck driver unknowingly hauled a cat named Miss Elvis nearly 500 miles from her home in Missouri. When the owner prayed for the kitten's return, she received a call from the driver just 30 minutes later — who then drove 16 hours round trip to bring the stowaway feline back home for Christmas.",
+    "alt_text": "A truck driver in a plaid shirt and baseball cap stands at a front door, holding a small gray kitten in one hand, while a woman in a housecoat looks down at the cat with joyful surprise.",
+    "image": "img/2026-12-27-1500-cat-delivery.png",
+    "source_name": "New York Post",
+    "source_url": "https://nypost.com/2026/12/26/us-news/driver-makes-950-mile-round-trip-from-chicago-to-missouri-to-return-kitten-that-snuck-onto-his-moving-truck/",
+    "panel_count": 1
   }
 ]
