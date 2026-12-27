@@ -1318,5 +1318,17 @@
     "source_name": "UPI Odd News",
     "source_url": "https://www.upi.com/Odd_News/2026/12/24/australia-sunshine-coast-snake-catchers-lizard-rafters/1111798114509",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-27-1200-seal-rescue",
+    "date": "2026-12-27T12:00:37.205127+01:00",
+    "title": "Seal Rescue",
+    "caption": "The rescue team had been alerted to a distressed party, but the situation was, in fact, under control.",
+    "blurb": "Coastguards abseiled down cliffs and an RNLI lifeboat launched at dawn on Boxing Day after reports of torch lights and shouting on a beach near The Needles. The search turned out to be triggered by a pair of seals loudly calling to their pup to join them in the water.",
+    "alt_text": "A coastguard in an orange rescue suit stands on a cliff edge, looking down with exhausted exasperation at two seals on the beach below, one of which is yelling at a smaller seal swimming in the water.",
+    "image": "img/2026-12-27-1200-seal-rescue.png",
+    "source_name": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6kggn45e27xo",
+    "panel_count": 1
   }
 ]
