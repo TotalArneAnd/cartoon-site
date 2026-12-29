@@ -1342,5 +1342,17 @@
     "source_name": "New York Post",
     "source_url": "https://nypost.com/2026/12/26/us-news/driver-makes-950-mile-round-trip-from-chicago-to-missouri-to-return-kitten-that-snuck-onto-his-moving-truck/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-29-1200-snowbot-quits",
+    "date": "2026-12-29T12:00:37.432586+01:00",
+    "title": "Snowbot quits",
+    "caption": "The supervisor was not impressed by the walkout.",
+    "blurb": "A humanoid robot named Syoma, dressed in a Santa suit, was deployed to clear snow outside an electronics store in Saratov, Russia. After struggling on the ice the previous day, the robot dropped its shovel and walked away from the job, and a second robot was brought in as a replacement.",
+    "alt_text": "One robot lies face-down in the snow with a dropped shovel, while another robot stands nearby shaking its head.",
+    "image": "img/2026-12-29-1200-snowbot-quits.png",
+    "source_name": "NDTV",
+    "source_url": "https://www.ndtv.com/offbeat/robot-quits-its-job-russian-humanoid-syoma-drops-shovel-and-walks-away-while-clearing-snow-12514505",
+    "panel_count": 1
   }
 ]
