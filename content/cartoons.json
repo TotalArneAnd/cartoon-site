@@ -1366,5 +1366,17 @@
     "source_name": "UPI",
     "source_url": "https://www.upi.com/Odd_News/2026/12/24/canada-squirrel-pizza-hamilton-ontario/9091798117721/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-29-2000-pizza-delivery",
+    "date": "2026-12-29T20:00:37.320174+01:00",
+    "title": "Pizza delivery",
+    "caption": "They had been told to watch the stove, but the instructions were vague.",
+    "blurb": "Two dogs left alone in a Michigan home started a kitchen fire after jumping up to reach a pizza box left on the stove. The burner was accidentally turned on, igniting the box. Firefighters put out the blaze and the dogs escaped unharmed.",
+    "alt_text": "Two dogs sit on a kitchen floor watching a pizza box burn on a glowing red stove burner. One dog looks guilty, the other looks proud.",
+    "image": "img/2026-12-29-2000-pizza-delivery.png",
+    "source_name": "MLive",
+    "source_url": "https://www.mlive.com/news/grand-rapids/2026/12/park-township-kitchen-fire-linked-to-pizza-box-left-on-stove-by-owners.html",
+    "panel_count": 1
   }
 ]
