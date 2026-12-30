@@ -1402,5 +1402,17 @@
     "source_name": "NBC Boston",
     "source_url": "https://www.nbcboston.com/news/local/whats-next-for-the-houseboat-that-washed-ashore-at-logan-airport/4069848/",
     "panel_count": 1
+  },
+  {
+    "slug": "2026-12-30-2000-found",
+    "date": "2026-12-30T20:00:37.229273+01:00",
+    "title": "Found",
+    "caption": "He had been expecting company.",
+    "blurb": "A small monkey escaped from its enclosure in Ripley County, Missouri on Christmas Day. A drone recovery company was called in and a drone operator located the primate sitting calmly on a stump in a wooded area. The monkey was uninjured and was safely reunited with its owner.",
+    "alt_text": "A small monkey wearing a tiny red Santa hat sits on a stump in a snowy wooded area, looking up and waving at a drone hovering above its head.",
+    "image": "img/2026-12-30-2000-found.png",
+    "source_name": "UPI",
+    "source_url": "https://www.upi.com/Odd_News/2026/12/29/escaped-monkey-ripley-county-missouri/2011798550750/",
+    "panel_count": 1
   }
 ]
