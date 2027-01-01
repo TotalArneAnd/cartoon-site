@@ -1474,5 +1474,17 @@
     "source_name": "France 24",
     "source_url": "https://www.france24.com/en/live-news/20261231-at-least-37-flights-set-to-take-off-in-2027-and-land-in-2026",
     "panel_count": 1
+  },
+  {
+    "slug": "2027-01-01-1500-shrimp-heist",
+    "date": "2027-01-01T15:00:37.320134+01:00",
+    "title": "Shrimp Heist",
+    "caption": "He had been told to expect shoplifters, but the union had not prepared him for this.",
+    "blurb": "A bird was filmed hopping inside the enclosed seafood display at an H-E-B in Frisco, Texas, before flying off with a stolen shrimp in its beak. The store immediately removed and discarded all affected product and deep-cleaned the case. The TikTok video delighted viewers even as it sparked conversations about grocery store hygiene.",
+    "alt_text": "A small bird stands in a grocery store seafood display case holding a shrimp in its beak, while a weary store employee stares at it.",
+    "image": "img/2027-01-01-1500-shrimp-heist.png",
+    "source_name": "UPI",
+    "source_url": "https://www.upi.com/Odd_News/2026/12/31/bird-H-E-B-store-frisco-texas/1591798727052",
+    "panel_count": 1
   }
 ]
