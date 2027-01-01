@@ -1462,5 +1462,17 @@
     "source_name": "The Reflector",
     "source_url": "https://www.reflector.com/features/entertainment/news-of-the-weird-goose-chase-makes-wild-holiday-celebration/article_3675b5ec-74df-4091-82cf-ab93457205b2.html",
     "panel_count": 2
+  },
+  {
+    "slug": "2027-01-01-1200-time-zone-trouble",
+    "date": "2027-01-01T12:00:37.280489+01:00",
+    "title": "Time Zone Trouble",
+    "caption": "The airline had promised a round-trip ticket to last year, but the fine print was ambiguous.",
+    "blurb": "At least 37 flights were scheduled to depart on January 1, 2027 and arrive on December 31, 2026 by crossing the International Date Line. The shortest of these time-bending flights took just 35 minutes between Samoa and American Samoa. A Russian domestic flight from Perm to Moscow also achieved the trick, landing five minutes before it departed.",
+    "alt_text": "Two pilots in an airplane cockpit, one pointing at a calendar where a date has been crossed out and rewritten twice, both looking confused.",
+    "image": "img/2027-01-01-1200-time-zone-trouble.png",
+    "source_name": "France 24",
+    "source_url": "https://www.france24.com/en/live-news/20261231-at-least-37-flights-set-to-take-off-in-2027-and-land-in-2026",
+    "panel_count": 1
   }
 ]
